@@ -1,0 +1,15 @@
+{
+  "title": "interpellat",
+  "author": "Kayra",
+  "url": "https://interpellat.com",
+  "description": "Essays, notes, and whatever else I'm thinking about.",
+  "nav": [
+    { "label": "essays", "url": "/essays/" },
+    { "label": "notes", "url": "/notes/" },
+    { "label": "reading", "url": "/reading/" },
+    { "label": "recs", "url": "/recommendations/" },
+    { "label": "projects", "url": "/projects/" },
+    { "label": "now", "url": "/now/" },
+    { "label": "about", "url": "/about/" }
+  ]
+}

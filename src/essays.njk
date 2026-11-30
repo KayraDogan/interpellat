@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Essays
+permalink: /essays/
+---
+<h1>Essays</h1>
+<ul>
+{%- for item in collections.essays %}
+<li>{{ item.date | short }} - <a href="{{ item.url }}">{{ item.data.title }}</a></li>
+{%- else %}
+<li><i>Nothing yet.</i></li>
+{%- endfor %}
+</ul>

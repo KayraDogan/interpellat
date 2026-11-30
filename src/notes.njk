@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: Notes
+permalink: /notes/
+---
+<h1>Notes</h1>
+<dl>
+{%- for item in collections.notes %}
+<dt>{{ item.date | short }} (<a href="{{ item.url }}">#</a>)</dt>
+<dd>{{ item.content | safe }}</dd>
+{%- else %}
+<dd><i>Nothing yet.</i></dd>
+{%- endfor %}
+</dl>

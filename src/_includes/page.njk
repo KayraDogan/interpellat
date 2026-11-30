@@ -1,0 +1,6 @@
+---
+layout: base.njk
+---
+<h1>{{ title }}</h1>
+{% if updated %}<p><i>Updated {{ updated | readable }}</i></p>{% endif %}
+{{ content | safe }}

@@ -1,0 +1,7 @@
+---
+layout: base.njk
+---
+{% if kind == "essay" %}<h1>{{ title }}</h1>{% endif %}
+<p><i>{{ page.date | readable }}</i></p>
+{{ content | safe }}
+<p><a href="/{{ kind }}s/">&larr; {{ kind }}s</a></p>

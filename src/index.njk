@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: interpellat
+---
+<p>I'm Kayra. I study neuroscience and philosophy and think a lot about what it means for a machine to reason. This is where I write things down before I'm sure of them.</p>
+
+<h2>Stream</h2>
+<dl>
+{%- for item in collections.stream %}
+<dt>{{ item.date | short }}{% if item.data.kind == "note" %} (<a href="{{ item.url }}">#</a>){% endif %}</dt>
+<dd>{% if item.data.kind == "essay" %}<p><a href="{{ item.url }}">{{ item.data.title }}</a>{% if item.data.description %}<br>{{ item.data.description }}{% endif %}</p>{% else %}{{ item.content | safe }}{% endif %}</dd>
+{%- endfor %}
+</dl>

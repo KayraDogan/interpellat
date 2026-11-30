@@ -1,0 +1,4 @@
+/* Almost nothing on purpose. The browser's defaults do the rest. */
+body { max-width: 40em; margin: 1em auto; padding: 0 1em; }
+img { max-width: 100%; height: auto; }
+pre { overflow-x: auto; }
